@@ -1,0 +1,5 @@
+/server
+/cli
+/seed
+*.test
+.env
